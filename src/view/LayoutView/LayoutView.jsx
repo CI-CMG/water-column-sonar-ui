@@ -5,7 +5,7 @@ import Navbar from "react-bootstrap/Navbar";
 import { Link } from "react-router-dom";
 import { PiCubeLight } from "react-icons/pi";
 import { PiMapTrifoldThin } from "react-icons/pi";
-import { PiGraphLight } from "react-icons/pi";
+import { PiGraphLight, PiBook } from "react-icons/pi";
 
 // https://react-icons.github.io/react-icons/search/#q=fish
 export default function LayoutView() {
@@ -52,6 +52,14 @@ export default function LayoutView() {
                 >
                   <PiCubeLight />
                   &nbsp;Water Column
+                </Nav.Link>
+
+                <Nav.Link
+                  as={Link}
+                  to="https://docs.echo.fish/"
+                >
+                  <PiBook />
+                  &nbsp;Docs
                 </Nav.Link>
 
                 <Nav.Link
