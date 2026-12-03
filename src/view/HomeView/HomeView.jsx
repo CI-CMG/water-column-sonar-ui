@@ -385,6 +385,27 @@ export default function HomeView() {
                 OSG. (2015). Open Science Data Federation. OSG.
                 https://doi.org/10.21231/0KVZ-VE57.
               </li>
+              <br />
+              <li>
+                Gutiérrez, M., Swartzman G., Bertrand, A., Bertrand S. (2007).
+                Anchovy (Engraulis ringens) and sardine (Sardinops sagax) spatial
+                dynamics and aggregation patterns in the Humboldt Current ecosystem,
+                Peru, from 1983–2003. Fisheries Oceanography, 16: 155-168.
+                https://doi.org/10.1111/j.1365-2419.2006.00422.x
+              </li>
+              <br />
+              <li>
+                Zhang, Y., Jech, J.M, Liu, Q., Wall, C.C., Lv, Qin. Under Revision.
+                Automatic identification of Alantic herring schools from multifrequency
+                echosounder data using semi-supervised machine learning. ICES Journal of Marine Science.
+              </li>
+              <br />
+              <li>
+                Zhang, Y., Wall, C.C., Jech, J.M. and Lv, Q. (2024), Developing a 
+                hybrid model with multiview learning for acoustic classification of 
+                Atlantic herring schools. Limnol Oceanogr Methods, 22: 351-368. 
+                https://doi.org/10.1002/lom3.10611
+              </li>
             </ul>
 
             <hr />
